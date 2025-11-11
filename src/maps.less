@@ -1,0 +1,20 @@
+/* Mapa de cores + mixin de botão */
+@cores: {
+  fundoPagina: @cor-fundo-pagina;
+  header:      @cor-header;
+  botao:       @cor-botao;
+  botaoHover:  @cor-botao-hover;
+  textoMenu:   @cor-texto-menu;
+};
+
+.btn() {
+  display: block;
+  text-align: center;
+  padding: @sp-8 0;
+  border-radius: 8px;
+  text-decoration: none;
+  background-color: @cores[botao];
+  color: @cores[textoMenu];
+
+  &:hover { background-color: @cores[botaoHover]; }
+}
